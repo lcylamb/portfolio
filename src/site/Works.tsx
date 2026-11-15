@@ -235,7 +235,7 @@ export default function Works({ lang = 'zh' }: { lang?: Locale }) {
         </ul>
 
         <div className="mt-6">
-          <Btn href="https://assistant-demo-0rgz.onrender.com/" external primary>
+          <Btn href="https://expense-assistant-py.onrender.com/" external primary>
             {t.openDemo}
           </Btn>
         </div>
