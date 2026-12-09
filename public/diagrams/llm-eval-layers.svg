@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" width="780" height="300" role="img" aria-label="评测的四层判定：结构底线永不豁免；语义、轨迹、期望值从数据算依次判定；已知不足只豁免语义层，碰到底线照样失败">
+  <rect width="780" height="300" fill="#ffffff"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#333333">
+    <text x="390" y="26" text-anchor="middle" font-size="12.5" font-weight="bold">四层判定：从硬到软，前一层不过后面不看</text>
+
+    <!-- 四层条 -->
+    <g font-size="12">
+      <!-- 1 -->
+      <rect x="60" y="48" width="430" height="46" rx="3" fill="#f2f2f2" stroke="#4d4d4d" stroke-width="1.2"/>
+      <text x="76" y="68" font-size="12.5" font-weight="bold">1　结构底线</text>
+      <text x="76" y="84" font-size="11" fill="#666666">字段白名单 · 金额溯源 · 日期容差 · 工具不失败</text>
+      <rect x="510" y="58" width="120" height="26" rx="13" fill="#4d4d4d"/>
+      <text x="570" y="75" text-anchor="middle" font-size="11" fill="#ffffff">永不豁免</text>
+
+      <!-- 2 -->
+      <rect x="78" y="106" width="412" height="46" rx="3" fill="#f7f7f7" stroke="#888888" stroke-width="1"/>
+      <text x="94" y="126" font-size="12.5" font-weight="bold">2　语义</text>
+      <text x="94" y="142" font-size="11" fill="#666666">该不该答「信息不足」 · 断言依据字段而非措辞</text>
+      <rect x="510" y="116" width="120" height="26" rx="13" fill="#ffffff" stroke="#888888" stroke-width="1"/>
+      <text x="570" y="133" text-anchor="middle" font-size="11">已知不足豁免此处</text>
+
+      <!-- 3 -->
+      <rect x="96" y="164" width="394" height="46" rx="3" fill="#f7f7f7" stroke="#888888" stroke-width="1"/>
+      <text x="112" y="184" font-size="12.5" font-weight="bold">3　轨迹</text>
+      <text x="112" y="200" font-size="11" fill="#666666">这题必须调过哪个工具 · 区分巧合与正确路径</text>
+
+      <!-- 4 -->
+      <rect x="114" y="222" width="376" height="46" rx="3" fill="#f7f7f7" stroke="#888888" stroke-width="1"/>
+      <text x="130" y="242" font-size="12.5" font-weight="bold">4　期望值从数据算</text>
+      <text x="130" y="258" font-size="11" fill="#666666">金额 / 明细 / 日期从库里读，不写死常量</text>
+
+      <!-- 右侧向下箭头 -->
+      <path d="M 545 96 L 545 108" stroke="#888888" stroke-width="1.2"/>
+      <path d="M 545 154 L 545 166" stroke="#888888" stroke-width="1.2"/>
+      <path d="M 545 212 L 545 224" stroke="#888888" stroke-width="1.2"/>
+    </g>
+
+    <!-- 底部说明 -->
+    <text x="60" y="288" font-size="11" fill="#666666">变异验证：注入幻觉 → 幻觉率 0/24 升到 24/24；移除防线 → 24 条全挂，含「已知不足」。</text>
+  </g>
+</svg>

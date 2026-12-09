@@ -114,6 +114,18 @@ export const ARTICLES: ArticleMeta[] = [
       'Practice notes: why postMessage is not real-time, why URL parameters are the only channel back, how to share login state safely, and a few pitfalls that cost us half a day each.',
     date: '2026-05-18',
   },
+  {
+    slug: 'llm-evaluation',
+    file: '08-llm-evaluation.md',
+    title: '模型把用户编的假金额抄进了答案',
+    description:
+      '一次只读问答的评测笔记：四层判定从硬到软、为什么故意留着 9 条「已知不足」，以及怎么反过来验证评测本身有没有牙齿。附一次真实的提示注入事故：思考模式下，模型把问题里编的 ¥777777.00 抄进了结论。',
+    date: '2026-12-09',
+    fileEn: 'en/08-llm-evaluation.md',
+    titleEn: 'The Model Copied a Fake Amount from the Prompt into Its Answer',
+    descriptionEn:
+      'Notes from building a read-only Q&A eval: four judgment layers from hard to soft, why nine known gaps stay in the table, and how to test the eval itself. Includes a real prompt-injection incident where the model copied an invented ¥777777.00 into its answer.',
+  },
 ];
 
 function extractBody(source: string): string {

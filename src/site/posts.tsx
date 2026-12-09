@@ -94,6 +94,15 @@ const POSTS_RAW: Post[] = [
     noteEn:
       'Why postMessage is not real-time, why URL parameters are the only channel back, and how to share login state safely',
   },
+  {
+    date: '2026-12-09',
+    title: '模型把用户编的假金额抄进了答案',
+    note: '一个只读问答的评测笔记：四层判定、故意留着的「已知不足」，以及评测本身怎么验证',
+    href: '/article/llm-evaluation',
+    titleEn: 'The Model Copied a Fake Amount from the Prompt into Its Answer',
+    noteEn:
+      'Notes from a read-only Q&A eval: four judgment layers, deliberate known gaps, and how to test the eval itself',
+  },
 ];
 
 /** 全站列表：一律按日期倒序（最新在前），不做置顶分块 —— 日期断了读起来像错乱。 */
