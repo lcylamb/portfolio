@@ -94,7 +94,7 @@ const COPY = {
     bffPointsTitle: '它做了什么',
     openDemo: '打开在线演示',
     bffNote:
-      '目前的状态：已部署并跑通（Render 免费实例，闲置会休眠，第一次打开可能要等十几秒）。已知不足照实写进了评测表：问数据里没有的字段时，模型的「数据不够」提示不够干脆，这类用例记成「已知不足」而不是从表里抹掉。',
+      '目前的状态：已部署并跑通（Render 免费实例，闲置会休眠，冷启动要等半分钟到一分钟，不是打不开）。已知不足照实写进了评测表：问数据里没有的字段时，模型的「数据不够」提示不够干脆，这类用例记成「已知不足」而不是从表里抹掉。',
   },
   en: {
     engineTitle: 'Dynamic Form Engine',
@@ -120,7 +120,7 @@ const COPY = {
     bffPointsTitle: 'What it does',
     openDemo: 'Open the live demo',
     bffNote:
-      'Current state: deployed and working (free Render instance — it sleeps when idle, so the first load may take ten-odd seconds). Known weaknesses are written into the eval table as-is: when asked about fields not in the data, the model\'s "insufficient data" reply is not firm enough — such cases are recorded as known issues, not deleted.',
+      'Current state: deployed and working (free Render instance — it sleeps when idle, so a cold start takes 30 to 60 seconds; that is waiting, not broken). Known weaknesses are written into the eval table as-is: when asked about fields not in the data, the model\'s "insufficient data" reply is not firm enough — such cases are recorded as known issues, not deleted.',
   },
 } as const;
 
